@@ -5,7 +5,7 @@ Software engineer based in Brazil. I work at **EBANX** on payment processing for
 Most of my day-to-day work lives in private company repositories, so this profile shows a small part of it.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,ts,js,py,mysql,gcp,aws,azure,firebase,nodejs,react,githubactions,cs&perline=13" alt="PHP, TypeScript, JavaScript, Python, MySQL, GCP, AWS, Azure, Firebase, Node.js, React, GitHub Actions, C#" />
+  <img src="https://skillicons.dev/icons?i=php,ts,js,py,mysql,gcp,aws,azure,firebase,nodejs,react,githubactions,docker,cs&perline=14" alt="PHP, TypeScript, JavaScript, Python, MySQL, GCP, AWS, Azure, Firebase, Node.js, React, GitHub Actions, Docker, C#" />
 </p>
 
 **What I work on**
@@ -15,7 +15,7 @@ Most of my day-to-day work lives in private company repositories, so this profil
 - Applied AI: AI agents and AI-assisted engineering with autonomous coding agents
 
 **Selected work**
-- 📄 [A Readiness Assessment Approach for Monolith Decomposition](https://doi.org/10.5281/zenodo.22698483): bachelor's thesis, grade 10/10, team of 3 (written in Portuguese)
+- 📄 [A Readiness Assessment Approach for Monolith Decomposition](https://doi.org/10.5281/zenodo.22698483): bachelor's thesis for my B.S. in Software Engineering at PUCPR, grade 10/10, team of 3 (written in Portuguese)
 - 🧭 [Interactive Guides](https://docs.ebanx.com/interactive-guides): I conceived them and built the proof of concept
 - 📚 [EBANX API Reference](https://docs.ebanx.com/api-reference): OpenAPI contracts I rebuilt and automated
 
