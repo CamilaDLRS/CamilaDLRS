@@ -1,6 +1,6 @@
 ### Hi, I'm Camila 👋
 
-Software engineer in Curitiba, Brazil. I work at **EBANX** on payment processing for cards and alternative payment methods, with a focus on performance, APIs and our developer platform.
+Software engineer based in Brazil. I work at **EBANX** on payment processing for cards and alternative payment methods, with a focus on performance, APIs and our developer platform.
 
 Most of my day-to-day work lives in private company repositories, so this profile shows a small part of it.
 
