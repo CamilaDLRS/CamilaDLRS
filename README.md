@@ -4,6 +4,10 @@ Software engineer based in Brazil. I work at **EBANX** on payment processing for
 
 Most of my day-to-day work lives in private company repositories, so this profile shows a small part of it.
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,ts,js,py,mysql,gcp,aws,firebase,nodejs,react,githubactions,cs&perline=12" alt="PHP, TypeScript, JavaScript, Python, MySQL, GCP, AWS, Firebase, Node.js, React, GitHub Actions, C#" />
+</p>
+
 **What I work on**
 - Backend services and APIs for payment authorization (PHP, TypeScript, SQL on GCP and AWS)
 - Contract-first APIs: OpenAPI contracts synced automatically to the public API Reference
@@ -16,3 +20,8 @@ Most of my day-to-day work lives in private company repositories, so this profil
 - 📚 [EBANX API Reference](https://docs.ebanx.com): OpenAPI contracts I rebuilt and automated
 
 **Elsewhere:** [LinkedIn](https://www.linkedin.com/in/camila-delarosa/)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CamilaDLRS/CamilaDLRS/output/github-snake-dark.svg" />
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/CamilaDLRS/CamilaDLRS/output/github-snake.svg" />
+</picture>
