@@ -9,7 +9,7 @@ Most of my day-to-day work lives in private company repositories, so this profil
 </p>
 
 <p align="left">
-  <img src="./assets/ask-camila.svg" width="680" alt="Terminal: ask camila how do you like to work. The part I enjoy most comes before the code: research and design. I write the spec, break the work down and get the right people on board. And I change course when a review shows a better way. And outside work? Planning the next trip in way too much detail, or out for a run." />
+  <img src="./assets/ask-camila.svg" width="680" alt="Terminal: ask camila how do you like to work. The part I enjoy most comes before the code: research and design. I write the spec, break the work down and get the right people on board. And I change course when a review shows a better way. And outside work? Building my own travel apps (I plan more trips than I actually take). Running for fun (not a real runner) and picking up new hobbies. Learning random things, memorizing useless ones, forgetting important ones." />
 </p>
 
 **What I work on**
