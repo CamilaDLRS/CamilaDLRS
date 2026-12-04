@@ -5,7 +5,7 @@ Software engineer based in Brazil. I work at **EBANX** on payment processing for
 Most of my day-to-day work lives in private company repositories, so this profile shows a small part of it.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,ts,js,py,mysql,gcp,aws,firebase,nodejs,react,githubactions,cs&perline=12" alt="PHP, TypeScript, JavaScript, Python, MySQL, GCP, AWS, Firebase, Node.js, React, GitHub Actions, C#" />
+  <img src="https://skillicons.dev/icons?i=php,ts,js,py,mysql,gcp,aws,azure,firebase,nodejs,react,githubactions,cs&perline=13" alt="PHP, TypeScript, JavaScript, Python, MySQL, GCP, AWS, Azure, Firebase, Node.js, React, GitHub Actions, C#" />
 </p>
 
 **What I work on**
